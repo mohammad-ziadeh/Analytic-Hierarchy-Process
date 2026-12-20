@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+    font: 16px/1.5 system-ui, sans-serif
+}
+
+main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 16px 60px
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin: 0 0 4px
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin: 32px 0 6px;
+    padding-top: 16px;
+    border-top: 1px solid #ccc
+}
+
+h3 {
+    font-size: 1rem;
+    margin: 20px 0 6px
+}
+
+p {
+    margin: 6px 0
+}
+
+.mute {
+    color: #666;
+    font-size: .9rem
+}
+
+input,
+select,
+button {
+    font: inherit;
+    color: #111;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px 8px
+}
+
+input[type=text] {
+    width: 100%
+}
+
+button {
+    cursor: pointer
+}
+
+button.main {
+    background: #0a58ca;
+    border-color: #0a58ca;
+    color: #fff
+}
+
+.row {
+    display: flex;
+    gap: 6px;
+    margin: 4px 0
+}
+
+.scroll {
+    overflow-x: auto
+}
+
+table {
+    border-collapse: collapse
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+    text-align: center
+}
+
+td.d {
+    color: #666
+}
+
+.w {
+    display: grid;
+    grid-template-columns: minmax(80px, 150px) 1fr 52px;
+    gap: 8px;
+    align-items: center;
+    margin: 4px 0
+}
+
+.bar {
+    height: 12px;
+    background: #ccc;
+    border-radius: 2px
+}
+
+.bar i {
+    display: block;
+    height: 100%;
+    background: #0a58ca;
+    border-radius: 2px
+}
+
+.top .bar i {
+    background: #137333
+}
+
+.num {
+    text-align: right;
+    font-variant-numeric: tabular-nums
+}
+
+.good {
+    color: #137333
+}
+
+.bad {
+    color: #b45309
+}
+
+.win {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 6px 0 10px
+}
