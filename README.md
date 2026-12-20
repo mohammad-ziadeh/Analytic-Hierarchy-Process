@@ -2,4 +2,4 @@
 
 ## Live website
 
-Launch the Decision Support App in your browser: [Analytic Hierarchy Process](https://mohammad-ziadeh.github.io/transportation-problem-table-generator/)
+Launch the Decision Support App in your browser: [Analytic Hierarchy Process](https://mohammad-ziadeh.github.io/Analytic-Hierarchy-Process/)
