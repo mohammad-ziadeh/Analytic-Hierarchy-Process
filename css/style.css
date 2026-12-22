@@ -42,8 +42,7 @@ p {
 }
 
 input,
-select,
-button {
+select {
     font: inherit;
     color: #111;
     background: #fff;
@@ -57,13 +56,25 @@ input[type=text] {
 }
 
 button {
-    cursor: pointer
+    cursor: pointer;
+    font: inherit;
+    color: #111;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px 8px
 }
 
-button.main {
-    background: #0a58ca;
-    border-color: #0a58ca;
-    color: #fff
+.add-btn {
+    background-color: #137333;
+    border: 1px solid #10642c;
+    color: #fff;
+}
+
+.remove-btn {
+    background-color: rgb(224, 0, 0);
+    border: 1px solid rgb(196, 0, 0);
+    color: #fff;
 }
 
 .row {
@@ -118,7 +129,6 @@ td.d {
 
 .num {
     text-align: right;
-    font-variant-numeric: tabular-nums
 }
 
 .good {

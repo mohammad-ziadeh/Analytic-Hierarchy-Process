@@ -149,8 +149,8 @@ function barRows(names, w) {
     return names.map((n, i) => `<div class="w${w[i] === mx ? ' top' : ''}"><span>${n}</span><div class="bar"><i style="width:${(w[i] * 100).toFixed(1)}%"></i></div><span class="num">${w[i].toFixed(3)}</span></div>`).join('');
 }
 function listEditor(title, arr, id) {
-    return `<h3>${title}</h3>` + arr.map((v, i) => `<div class="row"><input type="text" value="${v}" data-list="${id}" data-i="${i}" aria-label="${title} ${i + 1}"><button data-rm="${id}" data-i="${i}" aria-label="Remove ${v}">Remove</button></div>`).join('') +
-        `<button data-add="${id}">Add ${id === 'crit' ? 'criterion' : 'alternative'}</button>`;
+    return `<h3>${title}</h3>` + arr.map((v, i) => `<div class="row"><input type="text" value="${v}" data-list="${id}" data-i="${i}" aria-label="${title} ${i + 1}"><button class="remove-btn" data-rm="${id}" data-i="${i}" aria-label="Remove ${v}">Remove</button></div>`).join('') +
+        `<button data-add="${id}" class="add-btn">Add ${id === 'crit' ? 'criterion' : 'alternative'}</button>`;
 }
 function renderSetup() {
     document.getElementById('setup').innerHTML =
