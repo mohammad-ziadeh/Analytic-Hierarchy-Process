@@ -154,7 +154,6 @@ function listEditor(title, arr, id) {
 }
 function renderSetup() {
     document.getElementById('setup').innerHTML =
-        `<label for="goal" class="mute">Goal</label><input type="text" id="goal" value="${AHP.goal}" placeholder="What are you deciding?">` +
         listEditor('Criteria', AHP.crit, 'crit') + listEditor('Alternatives', AHP.alt, 'alt');
 }
 function renderOut() {
@@ -168,17 +167,16 @@ function renderOut() {
     t += '</table></div>';
     document.getElementById('out').innerHTML =
         `<h2>2. Compare the criteria</h2>
-        <p class="mute">${AHP.goal ? AHP.goal + '. ' : ''}Pick how much more important the row is than the column. 1 is equal, 9 is extremely more important, 1/9 is extremely less.</p>
+        
         ${matrixHTML(AHP.critMatrix, AHP.crit, 'c')}
         <h3>Criteria weights</h3>${barRows(AHP.crit, x)}${constRatioErr(AHP.critMatrix, x)}
         <h2>3. Compare the alternatives</h2>
-        <p class="mute">For each criterion, pick how much better the row alternative is than the column alternative.</p>`+
+        `+
         AHP.crit.map((c, k) => { const w = L[k]; return `<h3>${c}</h3>${matrixHTML(AHP.altMatrix[k], AHP.alt, 'a' + k)}${barRows(AHP.alt, w)}${constRatioErr(AHP.altMatrix[k], w)}` }).join('') +
         `<h2>4. Result</h2>
         <div class="win">${AHP.alt[order[0]]} ranks first</div>
         ${barRows(order.map(i => AHP.alt[i]), order.map(i => Y[i]))}
-        <h3>How the total was built</h3>${t}
-        <p class="mute">Total = sum of the alternative's score on each criterion times that criterion's weight.</p>`;
+        <h3>How the total was built</h3>${t}`;
 }
 
 
